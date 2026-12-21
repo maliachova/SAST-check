@@ -10,6 +10,12 @@ function generateToken() {
     return crypto.createHash('md5').update(Date.now().toString()).digest('hex');
 }
 
+
+
+
+
+
+
 // SAST Violation: Hardcoded credentials
 const DEFAULT_ADMIN = {
     username: 'admin',
